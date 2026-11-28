@@ -1,0 +1,46 @@
+# Dependencies
+**/node_modules/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Build output and test artifacts
+**/dist/
+**/build/
+**/coverage/
+**/.vite/
+**/.cache/
+playwright-report/
+test-results/
+
+# Private uploaded customer files
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+
+# Temporary files and logs
+tmp/
+temp/
+**/tmp/
+**/temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.log
+npm-debug.log*
+
+# Local databases and private keys
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS metadata
+.DS_Store
+Thumbs.db
